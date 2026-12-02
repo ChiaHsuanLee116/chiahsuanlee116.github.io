@@ -1,31 +1,98 @@
----
-layout: default
-title : 李佳轩的个人主页
-navbar_title: 主页
----
-{% include widgets/profile_card_zh.html %}
-
-{% if site.data.display.homepage.show_experience %}
-    {% include widgets/experience_card_zh.html %}
-{% endif %}
-    {% include widgets/pubs_zh.html %}
-{% if site.data.display.homepage.show_selected_publications %}
-    {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-    {% 
-        include widgets/publication_card_zh.html 
-        publications=pubs
-        title='<i class="fas fa-star"></i> 精选工作'
-    %}
-{% endif %}
-
-<div class="row mt-3">
-    <div class="col">
-        <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-4">
-                <div class="row">
-                   <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=7352ff&w=350&t=tt&d=smKvTEMs-9PjfOV0mteLc8s_gbkMhQeyMaEomFj4xWE&co=ffffff&cmo=ff9953&cmn=29e229&ct=000000"></script>
-                </div>
-            </div>
-        </div>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>李佳轩 | 流体力学</title>
+  <meta name="description" content="李佳轩，中国科学院力学研究所博士后（特别研究助理），研究界面不稳定性、多相流动与激波–界面相互作用。">
+  <meta name="theme-color" content="#fbfcfd">
+  <meta name="color-scheme" content="light dark">
+  <script src="assets/js/theme.js"></script>
+  <style>
+    html{background:#fbfcfd;color-scheme:light}
+    html[data-theme="dark"]{background:#11171c;color-scheme:dark}
+  </style>
+  <meta property="og:title" content="李佳轩 | 流体力学">
+  <meta property="og:description" content="李佳轩，中国科学院力学研究所博士后（特别研究助理），研究界面不稳定性、多相流动与激波–界面相互作用。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jia-xuan.li/zh.html">
+  <meta property="og:image" content="https://jia-xuan.li/assets/images/photos/me.webp">
+  <link rel="canonical" href="https://jia-xuan.li/zh.html">
+  <link rel="alternate" hreflang="en" href="https://jia-xuan.li/">
+  <link rel="alternate" hreflang="x-default" href="https://jia-xuan.li/">
+  <link rel="icon" type="image/png" href="assets/images/badges/imech.png">
+  <link rel="stylesheet" href="assets/css/academic.css">
+  <script defer src="assets/js/fluid-bg.js"></script>
+  <script defer src="assets/js/academic.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="site-brand" href="zh.html">李佳轩</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="zh.html" aria-current="page">主页</a>
+      <a href="zh.html#research">研究</a>
+      <a href="publications-zh.html">成果</a>
+      <a class="language" href="index.html" hreflang="en" lang="en">EN</a>
+      <button type="button" class="theme-toggle" hidden data-theme-toggle aria-label="切换配色主题" title="切换配色主题">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8 8 8 0 0 0-8-8Zm0 14.2V5.8a6.2 6.2 0 0 1 0 12.4Z"/></svg><span data-theme-label>跟随系统</span>
+      </button>
+    </nav>
+  </div></header>
+  <main id="main" class="shell" tabindex="-1">
+<section class="hero" aria-labelledby="name">
+  <div class="hero-copy">
+    <h1 id="name">李佳轩</h1>
+    <p class="alternate-name" lang="en">Jiaxuan Li</p>
+    <div class="affiliation"><img src="assets/images/badges/imech.png" width="57" height="57" alt=""><div><strong>博士后（特别研究助理）</strong><a href="https://www.imech.ac.cn/">中国科学院力学研究所</a><a href="https://lmfs.imech.cas.cn/">流固耦合系统力学重点实验室（LMFS）</a></div></div>
+    <div class="bio"><p>我目前主要关注<strong>多相流体界面的不稳定性与多相界面湍流</strong>，通过理论建模与直接数值模拟展开研究。我在<a href="https://www.ustc.edu.cn/">中国科学技术大学</a>获得流体力学博士学位，博士期间主要关注激波诱导界面不稳定性与扰动激波传播的理论与实验研究，师从<a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">罗喜胜教授</a>与<a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">翟志刚教授</a>。</p></div>
+    <div class="hero-actions">
+      <a class="button primary" href="publications-zh.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21V5.5Zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/></svg><span>全部学术成果</span></a>
+      <a class="button secondary" href="assets/Jiaxuan_Li_CV.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm1 7V3.5L18.5 9H15Zm-3 9.2-3.3-3.3 1.1-1.1 1.4 1.4V11h1.6v4.2l1.4-1.4 1.1 1.1L12 18.2Z"/></svg><span>学术简历 (CV)</span></a>
     </div>
-</div>
+    <ul class="profile-links"><li><a class="social-chip" href="https://scholar.google.com/citations?user=FIwjdMMAAAAJ"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm-6.5 9.65V16.5c0 2.07 2.91 3.75 6.5 3.75s6.5-1.68 6.5-3.75v-3.85L12 16.2 5.5 12.65Z"/></svg><span>Google Scholar</span></a></li><li><a class="social-chip" href="https://www.researchgate.net/profile/Jiaxuan_Li39"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h6.8c3.6 0 5.7 1.8 5.7 4.7 0 2.1-1.2 3.7-3.2 4.3L18.5 20h-3.6l-4.1-6.4H7.7V20H4.5V4Zm3.2 2.7v4.4h3.3c1.8 0 2.8-.8 2.8-2.2s-1-2.2-2.8-2.2H7.7Z"/></svg><span>ResearchGate</span></a></li><li><a class="social-chip" href="https://orcid.org/0009-0004-7672-3624"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-3.3 5.2a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1ZM7.8 9.8h1.8v7.1H7.8Zm3.7 0h3.3c2.9 0 4.6 1.5 4.6 3.55S17.7 16.9 14.8 16.9h-3.3Zm1.8 1.5v4.1h1.4c1.9 0 2.9-.8 2.9-2.05s-1-2.05-2.9-2.05Z"/></svg><span>ORCID</span></a></li><li><a class="social-chip" href="https://github.com/ChiaHsuanLee116"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.09.68-.22.68-.49v-1.73c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.13-4.55-5.04 0-1.11.39-2.02 1.03-2.73-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.04A9.38 9.38 0 0 1 12 6.88c.85 0 1.71.12 2.51.35 1.91-1.31 2.75-1.04 2.75-1.04.55 1.41.2 2.45.1 2.71.64.71 1.03 1.62 1.03 2.73 0 3.92-2.34 4.78-4.57 5.03.36.32.68.94.68 1.9v2.81c0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg><span>GitHub</span></a></li></ul>
+  </div>
+  <div class="hero-aside">
+    <figure class="hero-portrait"><img src="assets/images/photos/me.webp" width="735" height="551" fetchpriority="high" alt="李佳轩在香港龙脊"><figcaption>香港龙脊</figcaption></figure>
+    <dl class="hero-facts"><div><dt>坐标</dt><dd>北京 · 中科院力学所</dd></div><div><dt>方向</dt><dd>界面不稳定性 · 多相流 DNS</dd></div></dl>
+  </div>
+</section>
+<section class="section" id="research" aria-labelledby="research-title">
+  <div class="section-heading"><div class="section-heading-group"><span class="section-eyebrow"><span class="eyebrow-num">01</span> / 研究方向</span><h2 id="research-title">研究方向</h2></div></div>
+  <div class="research-grid"><article class="research-card"><ul class="research-figures" data-gallery aria-label="涡面诱导的界面湍流"><li><a href="assets/images/research/vortex-1.webp" data-caption="涡面诱导界面失稳的实验与数值对比"><img src="assets/images/research/vortex-1.webp" alt="涡面诱导界面失稳的实验与数值对比" width="531" height="460" style="--figure-ratio: 1.15434783"></a></li><li><a href="assets/images/research/vortex-2.webp" data-caption="涡面诱导界面卷起与液丝演化形态"><img src="assets/images/research/vortex-2.webp" alt="涡面诱导界面卷起与液丝演化形态" width="1184" height="312" style="--figure-ratio: 3.79487179"></a></li><li><a href="assets/images/research/vortex-3.webp" data-caption="三维多相界面湍流与液滴乳化的直接数值模拟结果"><img src="assets/images/research/vortex-3.webp" alt="三维多相界面湍流与液滴乳化的直接数值模拟结果" width="668" height="720" style="--figure-ratio: 0.92777778"></a></li></ul><div class="research-copy"><div class="research-meta-row"><span class="research-index">01</span><span class="research-tag">多相流动</span></div><h3>涡面诱导的界面湍流</h3><p>研究初始涡面模态的尺度与方位如何影响不可混溶变密度界面的非线性演化与湍流乳化。</p></div></article>
+<article class="research-card"><ul class="research-figures" data-gallery aria-label="激波与界面相互作用"><li><a href="assets/images/research/figure-8.svg" data-caption="经典与本文双界面 Richtmyer–Meshkov 不稳定性实验对比"><img src="assets/images/research/figure-8.svg" alt="经典与本文双界面 Richtmyer–Meshkov 不稳定性实验对比" width="1092" height="552" style="--figure-ratio: 1.97826087"></a></li><li><a href="assets/images/research/figure-9.webp" data-caption="汇聚激波管中重–轻型界面不稳定性的纹影实验图像"><img src="assets/images/research/figure-9.webp" alt="汇聚激波管中重–轻型界面不稳定性的纹影实验图像" width="600" height="628" style="--figure-ratio: 0.95541401"></a></li><li><a href="assets/images/research/figure-5.webp" data-caption="激波诱导单模界面演化的动态纹影实验序列"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/images/research/figure-5-preview.webp"><img src="assets/images/research/figure-5.webp" alt="激波诱导单模界面演化的动态纹影实验序列" width="700" height="357" style="--figure-ratio: 1.96078431"></picture></a></li><li><a href="assets/images/research/figure-6.webp" data-caption="多模界面轮廓的肥皂膜实验与模态理论预测对比"><img src="assets/images/research/figure-6.webp" alt="多模界面轮廓的肥皂膜实验与模态理论预测对比" width="960" height="671" style="--figure-ratio: 1.43070045"></a></li></ul><div class="research-copy"><div class="research-meta-row"><span class="research-index">02</span><span class="research-tag">RMI与扰动激波</span></div><h3>激波与界面相互作用</h3><p>研究可压缩性、模态耦合、汇聚几何与扰动入射激波对 Richtmyer–Meshkov 不稳定性及透射激波演化的影响。</p><a class="research-link" href="publications-zh.html">相关成果（12 篇期刊论文与博士论文） &rarr;</a></div></article>
+<article class="research-card research-card--single"><ul class="research-figures" aria-label="通气超空泡中的界面不稳定性"><li><a href="assets/images/research/figure-7.webp" data-caption="通气超空泡表面 PR–RT–KH 耦合界面不稳定性的物理模型示意图"><img src="assets/images/research/figure-7.webp" alt="通气超空泡表面 PR–RT–KH 耦合界面不稳定性的物理模型示意图" width="1175" height="586" style="--figure-ratio: 2.00511945"></a></li></ul><div class="research-copy"><div class="research-meta-row"><span class="research-index">03</span><span class="research-tag">通气超空泡</span></div><h3>通气超空泡中的界面不稳定性</h3><p>研究通气超空泡中类 Plateau–Rayleigh、Rayleigh–Taylor 与 Kelvin–Helmholtz（PR–RT–KH）耦合界面不稳定性的时空演化特性。</p></div></article></div>
+</section>
+<section class="section" aria-labelledby="selected-title">
+  <div class="section-heading"><div class="section-heading-group"><span class="section-eyebrow"><span class="eyebrow-num">02</span> / 精选论文</span><h2 id="selected-title">精选论文</h2></div><a href="publications-zh.html">查看全部论文</a></div>
+  <div class="featured-grid"><article class="featured-card"><div class="featured-media"><img src="assets/images/covers/cover6.webp" class="paper-figure" alt="" width="760" height="613"></div><div class="featured-copy"><p class="paper-meta">Journal of Fluid Mechanics <span aria-hidden="true">·</span> 2026<span class="paper-badge-new">最新</span></p><h3 lang="en"><a href="https://doi.org/10.1017/jfm.2026.11844">Rippled shock transmission through slow–fast interfaces</a></h3><p class="paper-authors" lang="en"><strong>Jiaxuan Li</strong>, <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Zhigang Zhai</a>, <a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">Xisheng Luo</a></p><div class="paper-links"><a href="https://doi.org/10.1017/jfm.2026.11844">DOI</a><a class="paper-link-code" href="https://github.com/ChiaHsuanLee116/Supplementary1">配套代码</a></div></div></article><article class="featured-card"><div class="featured-media"><img src="assets/images/covers/cover5.jpg" class="paper-figure" alt="" width="760" height="633"></div><div class="featured-copy"><p class="paper-meta">Journal of Fluid Mechanics <span aria-hidden="true">·</span> 2025</p><h3 lang="en"><a href="https://doi.org/10.1017/jfm.2025.10817">Modelling and mechanism of non-standard Richtmyer–Meshkov instability at heavy–light interfaces under moderate Mach numbers</a></h3><p class="paper-authors" lang="en"><strong>Jiaxuan Li</strong>, <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Zhigang Zhai</a></p><div class="paper-links"><a href="https://doi.org/10.1017/jfm.2025.10817">DOI</a></div></div></article><article class="featured-card"><div class="featured-media"><img src="assets/images/covers/cover4.jpg" class="paper-figure" alt="" width="760" height="428"></div><div class="featured-copy"><p class="paper-meta">Journal of Fluid Mechanics <span aria-hidden="true">·</span> 2025</p><h3 lang="en"><a href="https://doi.org/10.1017/jfm.2024.1125">Asymptotic matching modal model on Richtmyer–Meshkov instability</a></h3><p class="paper-authors" lang="en"><strong>Jiaxuan Li</strong>, <a href="https://www.researchgate.net/profile/Chenren-Chen">Chenren Chen</a>, <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Zhigang Zhai</a>, <a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">Xisheng Luo</a></p><div class="paper-links"><a href="https://doi.org/10.1017/jfm.2024.1125">DOI</a></div></div></article></div>
+</section>
+<section class="section" aria-labelledby="background-title">
+  <div class="section-heading"><div class="section-heading-group"><span class="section-eyebrow"><span class="eyebrow-num">03</span> / 学术经历</span><h2 id="background-title">学术经历</h2></div></div>
+  <div class="background-grid"><div class="timeline"><h3>研究与教学经历</h3><ul><li><span class="timeline-badge"><img src="assets/images/badges/imech.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>博士后（特别研究助理）</strong><time>2026年7月 – 至今</time></div><span class="timeline-org">中国科学院力学研究所</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/hkpolyu.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>研究助理</strong><time>2024年10月 – 2025年5月</time></div><span class="timeline-org">香港理工大学</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/ustcblack.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>助教（流体力学基础、气体动力学基础）</strong><time>2020年9月 – 2021年6月</time></div><span class="timeline-org">中国科学技术大学</span></div></li></ul></div><div class="timeline"><h3>教育经历</h3><ul><li><span class="timeline-badge"><img src="assets/images/badges/ustcred.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>近代力学系 <br> 流体力学博士</strong><time>2023年9月 – 2026年6月</time></div><span class="timeline-org">中国科学技术大学</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/ustcblue.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>近代力学系 <br> 流体力学硕士（硕博连读）</strong><time>2021年9月 – 2023年6月</time></div><span class="timeline-org">中国科学技术大学</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/ustcblack.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>理论与应用力学本科</strong><time>2017年9月 – 2021年6月</time></div><span class="timeline-org">中国科学技术大学</span></div></li></ul></div></div>
+  <div class="honors-block"><h3>荣誉与奖项</h3><ul class="honors-list"><li><span class="award-year">2026</span><span class="award-name">第22届全国激波与激波管学术会议优秀报告奖</span></li><li><span class="award-year">2026</span><span class="award-name">中国科学技术大学优秀毕业生</span></li><li><span class="award-year">2025</span><span class="award-name">中国科协青年科技人才培育工程博士生专项计划</span></li><li><span class="award-year">2025</span><span class="award-name">博士生国家奖学金</span></li></ul><details class="honors-more"><summary>展开更多荣誉与奖项（4 项）</summary><ul class="honors-list"><li><span class="award-year">2024</span><span class="award-name">第21届全国激波与激波管学术会议优秀论文奖</span></li><li><span class="award-year">2021–25</span><span class="award-name">中国科学技术大学研究生一等学业奖学金（2021、2022、2024、2025）</span></li><li><span class="award-year">2023</span><span class="award-name">中国科学技术大学研究生二等学业奖学金</span></li><li><span class="award-year">2021</span><span class="award-name">气体动力学基础（英）课程优秀助教</span></li></ul></details></div>
+</section>
+<section class="section contact" aria-labelledby="contact-title">
+  <div class="contact-intro"><span class="section-eyebrow"><span class="eyebrow-num">04</span> / 联系</span><h2 id="contact-title">联系</h2><p>欢迎就界面不稳定性、多相流与激波动力学开展学术交流。</p></div>
+  <div class="contact-actions">
+    <div class="contact-email">
+      <a class="button primary" href="mailto:lijiaxuan01@imech.ac.cn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2.2V17h16V7.2l-8 5.2-8-5.2Zm8 3.2 7.5-4.9h-15L12 10.4Z"/></svg><span>lijiaxuan01@imech.ac.cn</span></a>
+      <button type="button" class="button secondary copy-btn" data-copy-email="lijiaxuan01@imech.ac.cn" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3H6a2 2 0 0 0-2 2v12h2V5h10V3Zm3 4H10a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Zm0 14h-9V9h9v12Z"/></svg><span>复制</span></button>
+    </div>
+    <div class="contact-email-secondary">
+      <span class="email-tag">中科大</span>
+      <a class="secondary-mail-link" href="mailto:ljx439094210@mail.ustc.edu.cn">ljx439094210@mail.ustc.edu.cn</a>
+      <button type="button" class="copy-inline-btn" data-copy-email="ljx439094210@mail.ustc.edu.cn" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3H6a2 2 0 0 0-2 2v12h2V5h10V3Zm3 4H10a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Zm0 14h-9V9h9v12Z"/></svg><span>复制</span></button>
+    </div>
+    <div class="contact-extras"><details class="wechat-details"><summary>微信二维码</summary><div class="wechat-card"><img src="assets/images/etc/Wechat.png" width="440" height="601" loading="lazy" alt="微信联系二维码"><p class="wechat-note">添加微信时请备注您的<strong>姓名</strong>和<strong>单位</strong>，谢谢！</p></div></details></div>
+  </div>
+</section></main>
+  <footer class="site-footer"><div class="shell footer-inner">
+    <div><strong>李佳轩</strong><span>中国科学院力学研究所</span><span class="footer-updated">更新于 2026</span></div>
+    <div class="footer-links"><a href="mailto:lijiaxuan01@imech.ac.cn">邮件联系</a><a href="https://orcid.org/0009-0004-7672-3624">ORCID</a><a href="assets/Jiaxuan_Li_CV.pdf">学术简历</a></div>
+  </div></footer>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="返回顶部" title="返回顶部">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5 5.5 12l1.4 1.4 4.1-4.1V19h2V9.3l4.1 4.1 1.4-1.4L12 5.5Z"/></svg>
+  </button>
+</body>
+</html>

@@ -2,7 +2,8 @@
 title:          "Atwood-number dependence of the instability evolution at a shock-accelerated heavy fluid layer"
 date:           2026-01-14 00:01:00 +0800
 selected:       false
-pub:            "J. Fluid Mech."
+pub:            "Journal of Fluid Mechanics"
+citation: "1027, A13 (2026)"
 pub_date:       "2026"
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 abstract: >-
@@ -13,6 +14,5 @@ authors:
 - Jiaxuan Li
 - Zhigang Zhai
 links:
-  Paper: http://dx.doi.org/10.1017/jfm.2025.11064
+  Paper: https://doi.org/10.1017/jfm.2025.11064
 ---
-

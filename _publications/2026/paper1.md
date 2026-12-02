@@ -1,19 +1,18 @@
 ---
 title:          "Rippled shock transmission through slow–fast interfaces"
-date:           2026-06-06 00:01:00 +0800
-selected:       false
-pub:            "J. Fluid Mech."
-# pub_date:       "2025"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-custom4">Under-Review</span>'
+date:           2026-08-05 00:01:00 +0800
+selected:       true
+pub:            "Journal of Fluid Mechanics"
+citation: "1040, A35 (2026)"
+pub_date:       "2026"
 abstract: >-
-  The evolution of a rippled shock transmission through slow--fast interfaces is investigated, considering the phase-dependent initial conditions generated during transmission. A matched solution is first constructed by mapping the transmitted-shock initial amplitude and growth rate to an equivalent isolated-shock evolution, but only provides accurate predictions in the early stage. Then a generalized analytical model is derived by reducing the pressure-perturbation dynamics to the Klein--Gordon equation. The resulting Bessel-series solution retains the even-order terms that vanish in conventional initial-phase formulations, thereby enabling good prediction of transmitted shocks initiated at an arbitrary phase with nonzero initial pressure and normal-velocity perturbations. The results show that although the rippled transmitted shock evolution may be weakly sensitive to the detailed form of the boundary condition, it depends strongly on the relative shock--interface distance through acoustic feedback. Each slow--fast transmission significantly increases both the attenuation rate and the oscillation frequency of the shock-front perturbation. Using the explicit dependence of transmitted-shock initial conditions on the shock--interface parameters, we determine the optimal parameter combinations for suppressing corrugations, enabling active control of transmitted-shock perturbations.
-cover:          /assets/images/covers/cover6.png
+  An analytical model tracks a rippled shock after it crosses a slow–fast interface. The incident phase sets the transmitted shock’s initial corrugation and growth rate, while acoustic feedback from the interface shapes the subsequent oscillation. The model identifies conditions that suppress transmitted-shock corrugations across successive interfaces.
+cover:          /assets/images/covers/cover6.webp
 authors:
 - Jiaxuan Li
-# - Chenren Chen
-# - Zhigang Zhai
-# - Xisheng Luo
+- Zhigang Zhai
+- Xisheng Luo
 links:
+  Paper: https://doi.org/10.1017/jfm.2026.11844
   Code: https://github.com/ChiaHsuanLee116/Supplementary1
 ---
-

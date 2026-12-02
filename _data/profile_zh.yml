@@ -3,68 +3,62 @@ secondary_name: "Jiaxuan Li"
 navbar_name: "李佳轩"
 
 positions:
-- logo: /assets/images/badges/ustcred.jpg  # Logo is optional
-  name: 中国科学技术大学博士研究生
-#- name: Position 2 without logo
+- logo: /assets/images/badges/imech.png
+  name: 博士后（特别研究助理）
+  institution: 中国科学院力学研究所
+  laboratory: 流固耦合系统力学重点实验室（LMFS）
 
-
-email: "ljx439094210@mail.ustc.edu.cn"
+email: "lijiaxuan01@imech.ac.cn"
+email_secondary: "ljx439094210@mail.ustc.edu.cn"
 resume: /assets/Jiaxuan_Li_CV.pdf
-gscholar: FIwjdMMAAAAJ  # This is an example, replace it with your own Google Scholar ID
-#github: your_github_id
-#twitter: your_twitter_id  # Do not include the '@' symbol
-wechat_qrcode: /assets/images/etc/Wechat.jpg
+gscholar: FIwjdMMAAAAJ
+github: ChiaHsuanLee116
+wechat_qrcode: /assets/images/etc/Wechat.png
 wechat_prompt: >-
-  欢迎与我联系！
-linkedin: 佳轩-李-69937b377/
+  添加微信时请备注您的<strong>姓名</strong>和<strong>单位</strong>，谢谢！
 rgate: Jiaxuan_Li39
 orcid: 0009-0004-7672-3624
 
 short_bio_text_justify: false
 short_bio: >-
- <p> <a href="https://www.ustc.edu.cn">中国科学技术大学</a> (USTC)在读博士研究生，导师为<a href="http://staff.ustc.edu.cn/~xluo/">罗喜胜教授</a>与<a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">翟志刚教授</a>。</p>
- <p>我博士期间主要关注Richtmyer-Meshkov不稳定性(<a href="https://en.wikipedia.org/wiki/Richtmyer–Meshkov_instability">RMI</a>)的实验以及解析建模工作。</p>
+ <p>我目前主要关注<strong>多相流体界面的不稳定性与多相界面湍流</strong>，通过理论建模与直接数值模拟展开研究。我在<a href="https://www.ustc.edu.cn/">中国科学技术大学</a>获得流体力学博士学位，博士期间主要关注激波诱导界面不稳定性与扰动激波传播的理论与实验研究，师从<a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">罗喜胜教授</a>与<a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">翟志刚教授</a>。</p>
 
-portrait_url: /assets/images/photos/me.jpg
+portrait_url: /assets/images/photos/me.webp
 portrait_caption: >-
-  拍摄于龙脊山（中国香港）
+  香港龙脊
 
 education:
 - name: 中国科学技术大学
-  logo: /assets/images/badges/ustcred.jpg
-  position: >- 
+  logo: /assets/images/badges/ustcred.png
+  position: >-
     近代力学系 <br/>
-    流体力学博士研究生
-  date: 2023年9月至今
+    流体力学博士
+  date: 2023年9月 – 2026年6月
 - name: 中国科学技术大学
-  logo: /assets/images/badges/ustcblue.jpg
-  position: >- 
+  logo: /assets/images/badges/ustcblue.png
+  position: >-
     近代力学系 <br/>
-    流体力学硕士研究生
-  date: 2021年9月至2023年6月
+    流体力学硕士（硕博连读）
+  date: 2021年9月 – 2023年6月
 - name: 中国科学技术大学
-  logo: /assets/images/badges/ustcblack.jpg
-  position: 本科，理论与应用力学
-  date: 2017年9月至2021年6月
-- name: 哈尔滨市第三中学校
-  logo: /assets/images/badges/h3z.png
-  position: 高中生
-  date: 2014年9月至2017年6月
-  
+  logo: /assets/images/badges/ustcblack.png
+  position: 理论与应用力学本科
+  date: 2017年9月 – 2021年6月
+
 experience:
+ - name: 中国科学院力学研究所
+   logo: /assets/images/badges/imech.png
+   position: 博士后（特别研究助理）
+   date: 2026年7月 – 至今
  - name: 香港理工大学
-   logo: /assets/images/badges/hkpolyu.jpg
+   logo: /assets/images/badges/hkpolyu.png
    position: 研究助理
-   date: 2024年10月至2025年5月
+   date: 2024年10月 – 2025年5月
  - name: 中国科学技术大学
-   logo: /assets/images/badges/ustcblack.jpg
+   logo: /assets/images/badges/ustcblack.png
    position: 助教（流体力学基础、气体动力学基础）
-   date: 2020年9月至2021年6月
-# - name: University of Science and Technology of China
-#  logo: /assets/images/badges/ustcblack.jpg
-#  position: Teaching Assistant in Fluid Mechanics and Fundamentals in Gasdynamics
-#  date: Sep. 2020 - Jul. 2021
-  
+   date: 2020年9月 – 2021年6月
+
 awards:
 - name: 第22届全国激波与激波管学术会议优秀报告奖
   date: 2026
@@ -76,9 +70,20 @@ awards:
   date: 2025
 - name: 第21届全国激波与激波管学术会议优秀论文奖
   date: 2024
-- name: 研究生一等学业奖学金
-  date: 2021, 2022, 2024, 2025
-- name: 研究生二等学业奖学金
+- name: 中国科学技术大学研究生一等学业奖学金（2021、2022、2024、2025）
+  date: 2021–25
+- name: 中国科学技术大学研究生二等学业奖学金
   date: 2023
 - name: 气体动力学基础（英）课程优秀助教
   date: 2021
+
+research:
+- tag: 多相流动
+  name: 涡面诱导的界面湍流
+  description: 研究初始涡面模态的尺度与方位如何影响不可混溶变密度界面的非线性演化与湍流乳化。
+- tag: RMI与扰动激波
+  name: 激波与界面相互作用
+  description: 研究可压缩性、模态耦合、汇聚几何与扰动入射激波对 Richtmyer–Meshkov 不稳定性及透射激波演化的影响。
+- tag: 通气超空泡
+  name: 通气超空泡中的界面不稳定性
+  description: 研究通气超空泡中类 Plateau–Rayleigh、Rayleigh–Taylor 与 Kelvin–Helmholtz（PR–RT–KH）耦合界面不稳定性的时空演化特性。

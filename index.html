@@ -1,44 +1,98 @@
----
-layout: default
-title : Homepage of Jiaxuan Li
-navbar_title: Home
----
-{% include widgets/profile_card.html %}
-
-{% include widgets/debug_repo_name.html %}
-
-{% include widgets/debug_url.html %}
-
-{% if site.data.display.homepage.show_experience %}
-    {% include widgets/experience_card.html %}
-{% endif %}
-
-{% if site.data.display.homepage.show_news %}
-    {% assign count_news = site.news | size %}
-    {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-    {% endif %}
-{% endif %}
-
-{% if site.data.display.homepage.show_selected_publications %}
-    {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-    {% 
-        include widgets/publication_card.html 
-        publications=pubs
-        title='<i class="fas fa-star"></i> Selected Publications'
-    %}
-{% endif %}
-
-<div class="row mt-3">
-    <div class="col">
-        <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-4">
-                <div class="row">
-                   <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=7352ff&w=350&t=tt&d=smKvTEMs-9PjfOV0mteLc8s_gbkMhQeyMaEomFj4xWE&co=ffffff&cmo=ff9953&cmn=29e229&ct=000000"></script>
-                </div>
-            </div>
-        </div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiaxuan Li | Fluid Mechanics</title>
+  <meta name="description" content="Jiaxuan Li, postdoctoral researcher at the Institute of Mechanics, CAS. Research on interfacial instability, multiphase flow and shock–interface interactions.">
+  <meta name="theme-color" content="#fbfcfd">
+  <meta name="color-scheme" content="light dark">
+  <script src="assets/js/theme.js"></script>
+  <style>
+    html{background:#fbfcfd;color-scheme:light}
+    html[data-theme="dark"]{background:#11171c;color-scheme:dark}
+  </style>
+  <meta property="og:title" content="Jiaxuan Li | Fluid Mechanics">
+  <meta property="og:description" content="Jiaxuan Li, postdoctoral researcher at the Institute of Mechanics, CAS. Research on interfacial instability, multiphase flow and shock–interface interactions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jia-xuan.li/">
+  <meta property="og:image" content="https://jia-xuan.li/assets/images/photos/me.webp">
+  <link rel="canonical" href="https://jia-xuan.li/">
+  <link rel="alternate" hreflang="zh-CN" href="https://jia-xuan.li/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://jia-xuan.li/">
+  <link rel="icon" type="image/png" href="assets/images/badges/imech.png">
+  <link rel="stylesheet" href="assets/css/academic.css">
+  <script defer src="assets/js/fluid-bg.js"></script>
+  <script defer src="assets/js/academic.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="site-brand" href="index.html">Jiaxuan Li</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="index.html#research">Research</a>
+      <a href="publications.html">Publications</a>
+      <a class="language" href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+      <button type="button" class="theme-toggle" hidden data-theme-toggle aria-label="Toggle colour theme" title="Toggle colour theme">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8 8 8 0 0 0-8-8Zm0 14.2V5.8a6.2 6.2 0 0 1 0 12.4Z"/></svg><span data-theme-label>System</span>
+      </button>
+    </nav>
+  </div></header>
+  <main id="main" class="shell" tabindex="-1">
+<section class="hero" aria-labelledby="name">
+  <div class="hero-copy">
+    <h1 id="name">Jiaxuan Li</h1>
+    <p class="alternate-name" lang="zh-CN">李佳轩</p>
+    <div class="affiliation"><img src="assets/images/badges/imech.png" width="57" height="57" alt=""><div><strong>Postdoctoral Researcher · Special Research Assistant</strong><a href="https://www.imech.ac.cn/">Institute of Mechanics, Chinese Academy of Sciences</a><a href="https://lmfs.imech.cas.cn/english/">Key Laboratory of Mechanics of Fluid-Solid Coupling Systems (LMFS)</a></div></div>
+    <div class="bio"><p>I study <strong>interfacial instabilities and turbulence in multiphase flows</strong> through theoretical modelling and direct numerical simulation. I earned my Ph.D. in fluid mechanics from the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>, where I studied shock-induced interfacial instability and the propagation of perturbed shocks through theory and experiments under the supervision of <a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">Prof. Xisheng Luo</a> and <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Prof. Zhigang Zhai</a>.</p></div>
+    <div class="hero-actions">
+      <a class="button primary" href="publications.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21V5.5Zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/></svg><span>Publications</span></a>
+      <a class="button secondary" href="assets/Jiaxuan_Li_CV.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm1 7V3.5L18.5 9H15Zm-3 9.2-3.3-3.3 1.1-1.1 1.4 1.4V11h1.6v4.2l1.4-1.4 1.1 1.1L12 18.2Z"/></svg><span>Curriculum vitae</span></a>
     </div>
-</div>
-
- <link rel="icon" href="/assets/images/badges/ustcred.jpg">
+    <ul class="profile-links"><li><a class="social-chip" href="https://scholar.google.com/citations?user=FIwjdMMAAAAJ"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm-6.5 9.65V16.5c0 2.07 2.91 3.75 6.5 3.75s6.5-1.68 6.5-3.75v-3.85L12 16.2 5.5 12.65Z"/></svg><span>Google Scholar</span></a></li><li><a class="social-chip" href="https://www.researchgate.net/profile/Jiaxuan_Li39"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h6.8c3.6 0 5.7 1.8 5.7 4.7 0 2.1-1.2 3.7-3.2 4.3L18.5 20h-3.6l-4.1-6.4H7.7V20H4.5V4Zm3.2 2.7v4.4h3.3c1.8 0 2.8-.8 2.8-2.2s-1-2.2-2.8-2.2H7.7Z"/></svg><span>ResearchGate</span></a></li><li><a class="social-chip" href="https://orcid.org/0009-0004-7672-3624"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-3.3 5.2a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1ZM7.8 9.8h1.8v7.1H7.8Zm3.7 0h3.3c2.9 0 4.6 1.5 4.6 3.55S17.7 16.9 14.8 16.9h-3.3Zm1.8 1.5v4.1h1.4c1.9 0 2.9-.8 2.9-2.05s-1-2.05-2.9-2.05Z"/></svg><span>ORCID</span></a></li><li><a class="social-chip" href="https://github.com/ChiaHsuanLee116"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.09.68-.22.68-.49v-1.73c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.13-4.55-5.04 0-1.11.39-2.02 1.03-2.73-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.04A9.38 9.38 0 0 1 12 6.88c.85 0 1.71.12 2.51.35 1.91-1.31 2.75-1.04 2.75-1.04.55 1.41.2 2.45.1 2.71.64.71 1.03 1.62 1.03 2.73 0 3.92-2.34 4.78-4.57 5.03.36.32.68.94.68 1.9v2.81c0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg><span>GitHub</span></a></li></ul>
+  </div>
+  <div class="hero-aside">
+    <figure class="hero-portrait"><img src="assets/images/photos/me.webp" width="735" height="551" fetchpriority="high" alt="Jiaxuan Li at Dragon’s Back, Hong Kong"><figcaption>Dragon’s Back, Hong Kong</figcaption></figure>
+    <dl class="hero-facts"><div><dt>Location</dt><dd>Beijing · IMCAS</dd></div><div><dt>Focus</dt><dd>Interfacial Instability · Multiphase DNS</dd></div></dl>
+  </div>
+</section>
+<section class="section" id="research" aria-labelledby="research-title">
+  <div class="section-heading"><div class="section-heading-group"><span class="section-eyebrow"><span class="eyebrow-num">01</span> / RESEARCH</span><h2 id="research-title">Research</h2></div></div>
+  <div class="research-grid"><article class="research-card"><ul class="research-figures" data-gallery aria-label="Vortex-sheet-induced interfacial turbulence"><li><a href="assets/images/research/vortex-1.webp" data-caption="Vortex-sheet-induced interfacial instability comparing experiment and simulation"><img src="assets/images/research/vortex-1.webp" alt="Vortex-sheet-induced interfacial instability comparing experiment and simulation" width="531" height="460" style="--figure-ratio: 1.15434783"></a></li><li><a href="assets/images/research/vortex-2.webp" data-caption="Vortex-sheet-induced interfacial rollup and ligament formation"><img src="assets/images/research/vortex-2.webp" alt="Vortex-sheet-induced interfacial rollup and ligament formation" width="1184" height="312" style="--figure-ratio: 3.79487179"></a></li><li><a href="assets/images/research/vortex-3.webp" data-caption="DNS snapshot of 3D multiphase interfacial turbulence and droplet emulsification"><img src="assets/images/research/vortex-3.webp" alt="DNS snapshot of 3D multiphase interfacial turbulence and droplet emulsification" width="668" height="720" style="--figure-ratio: 0.92777778"></a></li></ul><div class="research-copy"><div class="research-meta-row"><span class="research-index">01</span><span class="research-tag">Multiphase flow</span></div><h3>Vortex-sheet-induced interfacial turbulence</h3><p>How the scales and orientations of initial vortex-sheet modes influence nonlinear interfacial evolution and turbulent emulsification in immiscible flows with density differences.</p></div></article>
+<article class="research-card"><ul class="research-figures" data-gallery aria-label="Shock–interface interactions"><li><a href="assets/images/research/figure-8.svg" data-caption="Comparison of classical and present double-interface Richtmyer–Meshkov instability experiments"><img src="assets/images/research/figure-8.svg" alt="Comparison of classical and present double-interface Richtmyer–Meshkov instability experiments" width="1092" height="552" style="--figure-ratio: 1.97826087"></a></li><li><a href="assets/images/research/figure-9.webp" data-caption="Convergent-geometry shock-tube schlieren images of heavy–light RMI"><img src="assets/images/research/figure-9.webp" alt="Convergent-geometry shock-tube schlieren images of heavy–light RMI" width="600" height="628" style="--figure-ratio: 0.95541401"></a></li><li><a href="assets/images/research/figure-5.webp" data-caption="Animated schlieren sequence of shock-induced single-mode interface evolution"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/images/research/figure-5-preview.webp"><img src="assets/images/research/figure-5.webp" alt="Animated schlieren sequence of shock-induced single-mode interface evolution" width="700" height="357" style="--figure-ratio: 1.96078431"></picture></a></li><li><a href="assets/images/research/figure-6.webp" data-caption="Multi-mode interface profiles comparing soap-film experiments and modal model"><img src="assets/images/research/figure-6.webp" alt="Multi-mode interface profiles comparing soap-film experiments and modal model" width="960" height="671" style="--figure-ratio: 1.43070045"></a></li></ul><div class="research-copy"><div class="research-meta-row"><span class="research-index">02</span><span class="research-tag">RMI and perturbed shock waves</span></div><h3>Shock–interface interactions</h3><p>How compressibility, mode coupling, convergent geometry and perturbed incident shocks affect Richtmyer–Meshkov instability and transmitted shock evolution.</p><a class="research-link" href="publications.html">Related publications (12 articles &amp; Ph.D. thesis) &rarr;</a></div></article>
+<article class="research-card research-card--single"><ul class="research-figures" aria-label="Interfacial instabilities in ventilated supercavities"><li><a href="assets/images/research/figure-7.webp" data-caption="Schematic of coupled Plateau–Rayleigh, Rayleigh–Taylor and Kelvin–Helmholtz instability on a ventilated supercavity"><img src="assets/images/research/figure-7.webp" alt="Schematic of coupled Plateau–Rayleigh, Rayleigh–Taylor and Kelvin–Helmholtz instability on a ventilated supercavity" width="1175" height="586" style="--figure-ratio: 2.00511945"></a></li></ul><div class="research-copy"><div class="research-meta-row"><span class="research-index">03</span><span class="research-tag">Ventilated supercavitation</span></div><h3>Interfacial instabilities in ventilated supercavities</h3><p>Spatiotemporal evolution of coupled interfacial instabilities akin to Plateau–Rayleigh, Rayleigh–Taylor and Kelvin–Helmholtz instabilities in ventilated supercavities.</p></div></article></div>
+</section>
+<section class="section" aria-labelledby="selected-title">
+  <div class="section-heading"><div class="section-heading-group"><span class="section-eyebrow"><span class="eyebrow-num">02</span> / SELECTED PAPERS</span><h2 id="selected-title">Selected papers</h2></div><a href="publications.html">All publications</a></div>
+  <div class="featured-grid"><article class="featured-card"><div class="featured-media"><img src="assets/images/covers/cover6.webp" class="paper-figure" alt="" width="760" height="613"></div><div class="featured-copy"><p class="paper-meta">Journal of Fluid Mechanics <span aria-hidden="true">·</span> 2026<span class="paper-badge-new">New</span></p><h3 lang="en"><a href="https://doi.org/10.1017/jfm.2026.11844">Rippled shock transmission through slow–fast interfaces</a></h3><p class="paper-authors" lang="en"><strong>Jiaxuan Li</strong>, <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Zhigang Zhai</a>, <a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">Xisheng Luo</a></p><div class="paper-links"><a href="https://doi.org/10.1017/jfm.2026.11844">DOI</a><a class="paper-link-code" href="https://github.com/ChiaHsuanLee116/Supplementary1">Code</a></div></div></article><article class="featured-card"><div class="featured-media"><img src="assets/images/covers/cover5.jpg" class="paper-figure" alt="" width="760" height="633"></div><div class="featured-copy"><p class="paper-meta">Journal of Fluid Mechanics <span aria-hidden="true">·</span> 2025</p><h3 lang="en"><a href="https://doi.org/10.1017/jfm.2025.10817">Modelling and mechanism of non-standard Richtmyer–Meshkov instability at heavy–light interfaces under moderate Mach numbers</a></h3><p class="paper-authors" lang="en"><strong>Jiaxuan Li</strong>, <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Zhigang Zhai</a></p><div class="paper-links"><a href="https://doi.org/10.1017/jfm.2025.10817">DOI</a></div></div></article><article class="featured-card"><div class="featured-media"><img src="assets/images/covers/cover4.jpg" class="paper-figure" alt="" width="760" height="428"></div><div class="featured-copy"><p class="paper-meta">Journal of Fluid Mechanics <span aria-hidden="true">·</span> 2025</p><h3 lang="en"><a href="https://doi.org/10.1017/jfm.2024.1125">Asymptotic matching modal model on Richtmyer–Meshkov instability</a></h3><p class="paper-authors" lang="en"><strong>Jiaxuan Li</strong>, <a href="https://www.researchgate.net/profile/Chenren-Chen">Chenren Chen</a>, <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Zhigang Zhai</a>, <a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">Xisheng Luo</a></p><div class="paper-links"><a href="https://doi.org/10.1017/jfm.2024.1125">DOI</a></div></div></article></div>
+</section>
+<section class="section" aria-labelledby="background-title">
+  <div class="section-heading"><div class="section-heading-group"><span class="section-eyebrow"><span class="eyebrow-num">03</span> / BACKGROUND</span><h2 id="background-title">Academic background</h2></div></div>
+  <div class="background-grid"><div class="timeline"><h3>Appointments and research experience</h3><ul><li><span class="timeline-badge"><img src="assets/images/badges/imech.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>Postdoctoral Researcher · Special Research Assistant</strong><time>Jul. 2026 – Present</time></div><span class="timeline-org">Institute of Mechanics, Chinese Academy of Sciences</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/hkpolyu.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>Research Administrative Assistant</strong><time>Oct. 2024 – May 2025</time></div><span class="timeline-org">Hong Kong Polytechnic University</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/ustcblack.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>Teaching Assistant, Fluid Mechanics &amp; Fundamentals of Gasdynamics</strong><time>Sep. 2020 – Jun. 2021</time></div><span class="timeline-org">University of Science and Technology of China</span></div></li></ul></div><div class="timeline"><h3>Education</h3><ul><li><span class="timeline-badge"><img src="assets/images/badges/ustcred.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>Department of Modern Mechanics <br> Ph.D. in Fluid Mechanics</strong><time>Sep. 2023 – Jun. 2026</time></div><span class="timeline-org">University of Science and Technology of China</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/ustcblue.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>Department of Modern Mechanics <br> M.E. in Fluid Mechanics (Master-to-Ph.D. track)</strong><time>Sep. 2021 – Jun. 2023</time></div><span class="timeline-org">University of Science and Technology of China</span></div></li><li><span class="timeline-badge"><img src="assets/images/badges/ustcblack.png" alt="" width="40" height="40" loading="lazy"></span><div class="timeline-body"><div class="timeline-head"><strong>B.S. in Theoretical and Applied Mechanics</strong><time>Sep. 2017 – Jun. 2021</time></div><span class="timeline-org">University of Science and Technology of China</span></div></li></ul></div></div>
+  <div class="honors-block"><h3>Honours and awards</h3><ul class="honors-list"><li><span class="award-year">2026</span><span class="award-name">Excellent Presentation Award, 22nd Chinese National Conference on Shock Waves and Shock Tubes</span></li><li><span class="award-year">2026</span><span class="award-name">Outstanding Graduate of <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a></span></li><li><span class="award-year">2025</span><span class="award-name">Young Science and Technology Scientists Sponsorship Program by CAST — Doctoral Student Special Plan</span></li><li><span class="award-year">2025</span><span class="award-name">National Scholarship for Doctoral Students</span></li></ul><details class="honors-more"><summary>More honours and awards (4)</summary><ul class="honors-list"><li><span class="award-year">2024</span><span class="award-name">Excellent Paper Award, 21st Chinese National Conference on Shock Waves and Shock Tubes</span></li><li><span class="award-year">2021–25</span><span class="award-name">First Prize Graduate Academic Scholarship, USTC (2021, 2022, 2024, 2025)</span></li><li><span class="award-year">2023</span><span class="award-name">Second Prize Graduate Academic Scholarship, USTC</span></li><li><span class="award-year">2021</span><span class="award-name">Outstanding Teaching Assistant Award in Fundamentals of Gasdynamics (EN)</span></li></ul></details></div>
+</section>
+<section class="section contact" aria-labelledby="contact-title">
+  <div class="contact-intro"><span class="section-eyebrow"><span class="eyebrow-num">04</span> / CONTACT</span><h2 id="contact-title">Contact</h2><p>I welcome discussions and collaborations on interfacial instability, multiphase flow and shock dynamics.</p></div>
+  <div class="contact-actions">
+    <div class="contact-email">
+      <a class="button primary" href="mailto:lijiaxuan01@imech.ac.cn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2.2V17h16V7.2l-8 5.2-8-5.2Zm8 3.2 7.5-4.9h-15L12 10.4Z"/></svg><span>lijiaxuan01@imech.ac.cn</span></a>
+      <button type="button" class="button secondary copy-btn" data-copy-email="lijiaxuan01@imech.ac.cn" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3H6a2 2 0 0 0-2 2v12h2V5h10V3Zm3 4H10a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Zm0 14h-9V9h9v12Z"/></svg><span>Copy</span></button>
+    </div>
+    <div class="contact-email-secondary">
+      <span class="email-tag">USTC</span>
+      <a class="secondary-mail-link" href="mailto:ljx439094210@mail.ustc.edu.cn">ljx439094210@mail.ustc.edu.cn</a>
+      <button type="button" class="copy-inline-btn" data-copy-email="ljx439094210@mail.ustc.edu.cn" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3H6a2 2 0 0 0-2 2v12h2V5h10V3Zm3 4H10a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Zm0 14h-9V9h9v12Z"/></svg><span>Copy</span></button>
+    </div>
+    <div class="contact-extras"><details class="wechat-details"><summary>WeChat QR code</summary><div class="wechat-card"><img src="assets/images/etc/Wechat.png" width="440" height="601" loading="lazy" alt="WeChat contact QR code"><p class="wechat-note">Please include your <strong>name</strong> and <strong>affiliation</strong> when adding me on WeChat.</p></div></details></div>
+  </div>
+</section></main>
+  <footer class="site-footer"><div class="shell footer-inner">
+    <div><strong>Jiaxuan Li</strong><span>Institute of Mechanics, Chinese Academy of Sciences</span><span class="footer-updated">Updated 2026</span></div>
+    <div class="footer-links"><a href="mailto:lijiaxuan01@imech.ac.cn">Email</a><a href="https://orcid.org/0009-0004-7672-3624">ORCID</a><a href="assets/Jiaxuan_Li_CV.pdf">CV (PDF)</a></div>
+  </div></footer>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top" title="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5 5.5 12l1.4 1.4 4.1-4.1V19h2V9.3l4.1 4.1 1.4-1.4L12 5.5Z"/></svg>
+  </button>
+</body>
+</html>

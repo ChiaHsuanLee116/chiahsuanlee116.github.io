@@ -1,8 +1,9 @@
 ---
 title:          "Attenuation of Richtmyer-Meshkov instability growth of fluid layer via double shock"
-date:           2025-2-20 00:01:00 +0800
+date:           2025-02-20 00:01:00 +0800
 selected:       false
-pub:            "Sci. China-Phys. Mech. Astron."
+pub:            "Science China Physics, Mechanics & Astronomy"
+citation: "68, 244711 (2025)"
 pub_date:       "2025"
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 abstract: >-
@@ -11,8 +12,9 @@ abstract: >-
 authors:
 - Chenren Chen
 - Jiaxuan Li
+- He Wang
 - Zhigang Zhai
 - Xisheng Luo
 links:
-  Paper: http://dx.doi.org/10.1007/s11433-024-2592-5
+  Paper: https://doi.org/10.1007/s11433-024-2592-5
 ---

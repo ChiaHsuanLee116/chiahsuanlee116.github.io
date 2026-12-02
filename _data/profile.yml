@@ -3,83 +3,87 @@ secondary_name: "李佳轩"
 navbar_name: "Jiaxuan Li"
 
 positions:
-- logo: /assets/images/badges/ustcred.jpg  # Logo is optional
-  name: Ph. D. Candidate at University of Science and Technology of China
-#- name: Position 2 without logo
+- logo: /assets/images/badges/imech.png
+  name: Postdoctoral Researcher · Special Research Assistant
+  institution: Institute of Mechanics, Chinese Academy of Sciences
+  laboratory: Key Laboratory of Mechanics of Fluid-Solid Coupling Systems (LMFS)
 
-
-email: "ljx439094210@mail.ustc.edu.cn"
+email: "lijiaxuan01@imech.ac.cn"
+email_secondary: "ljx439094210@mail.ustc.edu.cn"
 resume: /assets/Jiaxuan_Li_CV.pdf
-gscholar: FIwjdMMAAAAJ  # This is an example, replace it with your own Google Scholar ID
-#github: your_github_id
-#twitter: your_twitter_id  # Do not include the '@' symbol
-wechat_qrcode: /assets/images/etc/Wechat.jpg
+gscholar: FIwjdMMAAAAJ
+github: ChiaHsuanLee116
+wechat_qrcode: /assets/images/etc/Wechat.png
 wechat_prompt: >-
-  Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
-linkedin: 佳轩-李-69937b377/
+  Please include your <strong>name</strong> and <strong>affiliation</strong> when adding me on WeChat.
 rgate: Jiaxuan_Li39
 orcid: 0009-0004-7672-3624
 
 short_bio_text_justify: false
 short_bio: >-
- <p>I'm Jiaxuan Li (李佳轩), a Ph. D. Candidate from <a href="https://www.ustc.edu.cn">USTC</a> (University of Science and Technology of China), supervised by <a href="http://staff.ustc.edu.cn/~xluo/">Prof. Xisheng Luo</a> and <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Prof. Zhigang Zhai</a>.</p>
- <p>My main research interest is in Fluid Mechanics, including experiments and modelings on Richtmyer-Meshkov instability (<a href="https://en.wikipedia.org/wiki/Richtmyer–Meshkov_instability">RMI</a>). You are always welcome to contact me for academic discussions and collaborations!</p>
+ <p>I study <strong>interfacial instabilities and turbulence in multiphase flows</strong> through theoretical modelling and direct numerical simulation. I earned my Ph.D. in fluid mechanics from the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>, where I studied shock-induced interfacial instability and the propagation of perturbed shocks through theory and experiments under the supervision of <a href="https://bkjy.ucas.ac.cn/index.php/szdw/bzr/249-2024/7224-2409">Prof. Xisheng Luo</a> and <a href="https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/index.htm">Prof. Zhigang Zhai</a>.</p>
 
-portrait_url: /assets/images/photos/me.jpg
+portrait_url: /assets/images/photos/me.webp
 portrait_caption: >-
-  Photo at the Dragon's Back (龙脊山).
+  Dragon’s Back, Hong Kong
 
 education:
 - name: University of Science and Technology of China
-  logo: /assets/images/badges/ustcred.jpg
-  position: >- 
+  logo: /assets/images/badges/ustcred.png
+  position: >-
     Department of Modern Mechanics <br/>
-    Ph.D. Candidate in Fluid Mechanics
-  date: Sep. 2023 - Present
+    Ph.D. in Fluid Mechanics
+  date: Sep. 2023 – Jun. 2026
 - name: University of Science and Technology of China
-  logo: /assets/images/badges/ustcblue.jpg
-  position: >- 
+  logo: /assets/images/badges/ustcblue.png
+  position: >-
     Department of Modern Mechanics <br/>
-    M.E. Student in Fluid Mechanics
-  date: Sep. 2021 - Jul. 2023
+    M.E. in Fluid Mechanics (Master-to-Ph.D. track)
+  date: Sep. 2021 – Jun. 2023
 - name: University of Science and Technology of China
-  logo: /assets/images/badges/ustcblack.jpg
+  logo: /assets/images/badges/ustcblack.png
   position: B.S. in Theoretical and Applied Mechanics
-  date: Sep. 2017 - Jul. 2021
-- name: Harbin No.3 High School
-  logo: /assets/images/badges/h3z.png
-  position: high-school student
-  date: Sep. 2014 - Jul. 2017
-  
+  date: Sep. 2017 – Jun. 2021
+
 experience:
+ - name: Institute of Mechanics, Chinese Academy of Sciences
+   logo: /assets/images/badges/imech.png
+   position: Postdoctoral Researcher · Special Research Assistant
+   date: Jul. 2026 – Present
  - name: Hong Kong Polytechnic University
-   logo: /assets/images/badges/hkpolyu.jpg
+   logo: /assets/images/badges/hkpolyu.png
    position: Research Administrative Assistant
-   date: Oct. 2024 - May. 2025
+   date: Oct. 2024 – May 2025
  - name: University of Science and Technology of China
-   logo: /assets/images/badges/ustcblack.jpg
-   position: Teaching Assistant in Fluid Mechanics & Fundamentals in Gasdynamics
-   date: Sep. 2020 - Jul. 2021
-# - name: University of Science and Technology of China
-#  logo: /assets/images/badges/ustcblack.jpg
-#  position: Teaching Assistant in Fluid Mechanics and Fundamentals in Gasdynamics
-#  date: Sep. 2020 - Jul. 2021
-  
+   logo: /assets/images/badges/ustcblack.png
+   position: Teaching Assistant, Fluid Mechanics & Fundamentals of Gasdynamics
+   date: Sep. 2020 – Jun. 2021
+
 awards:
-- name: Excellent presentation award in the 22nd Chinese National Conference on Shock Waves and Shock Tubes.
+- name: Excellent Presentation Award, 22nd Chinese National Conference on Shock Waves and Shock Tubes
   date: 2026
-- name: Outstanding Graduate of <a href="https://www.ustc.edu.cn">University of Science and Technology of China</a>
+- name: Outstanding Graduate of <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>
   date: 2026
-- name: Young Science and Technology Scientists Sponsorship Program by CAST - Doctoral Student Special Plan
+- name: Young Science and Technology Scientists Sponsorship Program by CAST — Doctoral Student Special Plan
   date: 2025
-- name: National scholarship for doctoral students.
+- name: National Scholarship for Doctoral Students
   date: 2025
-- name: Excellent paper award in the 21st Chinese National Conference on Shock Waves and Shock Tubes.
+- name: Excellent Paper Award, 21st Chinese National Conference on Shock Waves and Shock Tubes
   date: 2024
-- name: The First Prize scholarship of USTC.
-  date: 2021, 2022, 2024, 2025
-- name: The Second Prize scholarship of USTC.
+- name: First Prize Graduate Academic Scholarship, USTC (2021, 2022, 2024, 2025)
+  date: 2021–25
+- name: Second Prize Graduate Academic Scholarship, USTC
   date: 2023
-- name: Outstanding Teaching Assistant Award in Fundamentals of Gasdynamics (EN).
+- name: Outstanding Teaching Assistant Award in Fundamentals of Gasdynamics (EN)
   date: 2021
 
+research:
+- tag: Multiphase flow
+  name: Vortex-sheet-induced interfacial turbulence
+  description: How the scales and orientations of initial vortex-sheet modes influence nonlinear interfacial evolution and turbulent emulsification in immiscible flows with density differences.
+- tag: RMI and perturbed shock waves
+  name: Shock–interface interactions
+  description: How compressibility, mode coupling, convergent geometry and perturbed incident shocks affect Richtmyer–Meshkov instability and transmitted shock evolution.
+- tag: Ventilated supercavitation
+  name: Interfacial instabilities in ventilated supercavities
+  description: Spatiotemporal evolution of coupled interfacial instabilities akin to Plateau–Rayleigh, Rayleigh–Taylor and Kelvin–Helmholtz instabilities in ventilated supercavities.
