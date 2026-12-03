@@ -154,7 +154,7 @@ FIGURE_META = {
     },
     ("vortex", 2): {
         "path": "assets/images/research/vortex-2.webp",
-        "size": (1184, 312),
+        "size": (2048, 1882),
         "en": "Vortex-sheet-induced interfacial rollup and ligament formation",
         "zh": "涡面诱导界面卷起与液丝演化形态",
     },
@@ -163,6 +163,12 @@ FIGURE_META = {
         "size": (668, 720),
         "en": "DNS snapshot of 3D multiphase interfacial turbulence and droplet emulsification",
         "zh": "三维多相界面湍流与液滴乳化的直接数值模拟结果",
+    },
+    ("vortex", 4): {
+        "path": "assets/images/research/vortex-curvilinear.webp",
+        "size": (2048, 2048),
+        "en": "Vortex-sheet-induced interfacial instability in curvilinear coordinates",
+        "zh": "曲面坐标系下的涡面诱导界面失稳",
     },
     ("rmi", 8): {
         "path": "assets/images/research/figure-8.svg",
@@ -285,17 +291,9 @@ def home(lang: str, publications_page: str) -> str:
         strip = f'<ul class="research-figures"{gallery_attr} aria-label="{title}">{"".join(figures)}</ul>'
         tag_html = f'<span class="research-tag">{tag}</span>' if tag else ""
         meta_row = f'<div class="research-meta-row"><span class="research-index">{idx:02d}</span>{tag_html}</div>'
-        related_link = ""
-        if idx == 2:
-            rel_label = (
-                f"相关成果（{len(journals)} 篇期刊论文与博士论文） &rarr;"
-                if zh
-                else f"Related publications ({len(journals)} articles &amp; Ph.D. thesis) &rarr;"
-            )
-            related_link = f'<a class="research-link" href="{publications_page}">{rel_label}</a>'
         copy_block = (
             f'<div class="research-copy">{meta_row}<h3>{title}</h3>'
-            f'<p>{escape(theme["description"])}</p>{related_link}</div>'
+            f'<p>{escape(theme["description"])}</p></div>'
         )
         return f'<article class="{card_class}">{strip}{copy_block}</article>'
 
@@ -305,7 +303,7 @@ def home(lang: str, publications_page: str) -> str:
             zip(
                 p["research"],
                 [
-                    [("vortex", 1), ("vortex", 2), ("vortex", 3)],
+                    [("vortex", 1), ("vortex", 2), ("vortex", 3), ("vortex", 4)],
                     [("rmi", 8), ("rmi", 9), ("rmi", 5), ("rmi", 6)],
                     [("cav", 7)],
                 ],
